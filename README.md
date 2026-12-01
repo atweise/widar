@@ -1,5 +1,7 @@
 # 1-TX 4-RX FMCW Phased Array Radar
 
+Named "WiDAR" for its use of the 2.4GHz ISM band also used by microwave ovens and WiFi. 
+
 Theo Weise
 
 <img width="777" height="762" alt="Screenshot 2026-11-30 210636" src="https://github.com/user-attachments/assets/ccacef62-fb53-419c-b0b4-008679c6cb48" />
